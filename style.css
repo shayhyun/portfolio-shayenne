@@ -207,3 +207,74 @@ h1, h2, h3 { font-family: var(--display); }
     height: 320px;
   }
 }
+
+/* PORTFÓLIO DO OTÁVIO */
+
+.otavio-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  padding: 25px;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(40, 110, 190, 0.35), transparent 45%),
+    linear-gradient(135deg, #07111f, #102b4a);
+  border: 1px solid rgba(100, 170, 255, 0.18);
+}
+
+.otavio-window {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: #fff;
+}
+
+.otavio-label {
+  color: #83baff;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.otavio-window strong {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 0.95;
+  letter-spacing: -2px;
+}
+
+.otavio-window strong span {
+  color: #68aaff;
+}
+
+.otavio-window small {
+  color: #b3c6dc;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.otavio-symbol {
+  position: absolute;
+  right: 5px;
+  bottom: 0;
+  color: #83baff;
+  font-size: 35px;
+}
+
+.project-link {
+  display: inline-block;
+  margin: 0 20px 20px;
+  color: #65dba9;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-link:hover {
+  color: #fff;
+  transform: translateX(4px);
+}
