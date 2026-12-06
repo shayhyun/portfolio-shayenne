@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shayenne Almeida Dev — criação de sites modernos, responsivos e funcionais.">
+  <meta name="theme-color" content="#07110e">
+
+  <title>Shayenne Almeida Dev | Desenvolvimento Web</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">S<span>.</span></span>
+      <span class="brand-name">SHAYENNE <b>DEV</b></span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="nav-links">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato" class="nav-cta">Contato ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero container" id="inicio">
+
+  <div class="hero-copy">
+    <div class="eyebrow">
+      <span class="status-dot"></span>
+      DESENVOLVIMENTO WEB
+    </div>
+
+    <h1>Ideias que ganham<br>vida na <span>web.</span></h1>
+
+    <p class="hero-description">
+      Olá! Eu sou <strong>Shayenne Almeida</strong>, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedora web em formação.
+
+      Crio experiências digitais modernas, responsivas e funcionais para transformar ideias em projetos reais.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button button-primary" href="#projetos">Conheça meus projetos ↗</a>
+      <a class="button button-ghost" href="#contato">Entre em contato</a>
+    </div>
+
+    <div class="hero-note">
+      <span class="note-line"></span>
+      Transformando ideias em experiências digitais.
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="visual-grid"></div>
+    <div class="hero-glow"></div>
+
+    <div class="code-card">
+      <div class="code-card-top">
+        <span></span><span></span><span></span>
+        <small>hello-world.js</small>
+      </div>
+
+      <div class="code-lines">
+        <p><i>01</i> <span class="code-purple">const</span> developer = {</p>
+        <p><i>02</i> &nbsp; name: <span class="code-green">'Shayenne'</span>,</p>
+        <p><i>03</i> &nbsp; focus: <span class="code-green">'web development'</span>,</p>
+        <p><i>04</i> &nbsp; creativity: <span class="code-orange">true</span></p>
+        <p><i>05</i> };</p>
+        <p><i>06</i> <span class="code-purple">console</span>.log(developer);</p>
+      </div>
+    </div>
+
+    <div class="floating-tag tag-html">HTML5</div>
+    <div class="floating-tag tag-css">CSS3</div>
+    <div class="floating-tag tag-js">JS</div>
+
+    <div class="visual-caption">
+      <span class="caption-pulse"></span>
+      CONSTRUINDO O DIGITAL
+    </div>
+  </div>
+
+</section>
+
+<section class="tech-strip">
+  <div class="container tech-inner">
+    <span>TECNOLOGIAS</span>
+    <b>HTML5</b>
+    <i></i>
+    <b>CSS3</b>
+    <i></i>
+    <b>JAVASCRIPT</b>
+    <i></i>
+    <b>RESPONSIVIDADE</b>
+  </div>
+</section>
+
+<section class="section container" id="sobre">
+
+  <div class="section-heading">
+    <span class="section-kicker">QUEM SOU</span>
+    <h2>Um pouco sobre <span>mim.</span></h2>
+  </div>
+
+  <div class="about-layout">
+
+    <div class="about-photo">
+      <img src="/imagems/WhatsApp Image 2026-12-06 at 12.56.22.jpeg" alt="Foto de Shayenne Almeida">
+      <div class="photo-decoration"></div>
+    </div>
+
+    <div class="about-copy">
+
+      <p class="about-lead">
+        Tecnologia, criatividade e vontade de transformar ideias em soluções.
+      </p>
+
+      <p>
+        Sou estudante de Análise e Desenvolvimento de Sistemas e estou desenvolvendo minhas habilidades em programação, criação de interfaces e desenvolvimento web.
+      </p>
+
+      <p>
+        Tenho interesse em criar sites que unam design moderno, navegação intuitiva e boa experiência em celulares, tablets e computadores.
+      </p>
+
+      <p>
+        Estou em constante aprendizado, construindo projetos práticos e buscando oportunidades para crescer profissionalmente na área de tecnologia.
+      </p>
+
+      <div class="about-pills">
+        <span>Aprendizado contínuo</span>
+        <span>Criatividade</span>
+        <span>Desenvolvimento web</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="servicos">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-kicker">O QUE POSSO FAZER</span>
+      <h2>Soluções para sua <span>presença digital.</span></h2>
+      <p class="section-intro">
+        Soluções digitais para apresentar seu trabalho, valorizar sua marca e aproximar você dos seus clientes.
+      </p>
+    </div>
+
+    <div class="service-grid">
+
+      <article class="service-card">
+        <div class="service-icon">⌘</div>
+        <h3>Landing Pages</h3>
+        <p>Páginas modernas para divulgar serviços, campanhas, produtos e eventos.</p>
+        <span class="card-arrow">↗</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">▤</div>
+        <h3>Portfólios</h3>
+        <p>Sites profissionais para apresentar projetos, habilidades e experiências.</p>
+        <span class="card-arrow">↗</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">▦</div>
+        <h3>Sites institucionais</h3>
+        <p>Presença digital para empresas, profissionais e pequenos negócios.</p>
+        <span class="card-arrow">↗</span>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">☷</div>
+        <h3>Cardápios digitais</h3>
+        <p>Apresentação organizada de produtos, preços e informações.</p>
+        <span class="card-arrow">↗</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section container" id="projetos">
+
+  <div class="section-heading projects-heading">
+    <div>
+      <span class="section-kicker">MEU TRABALHO</span>
+      <h2>Projetos em <span>destaque.</span></h2>
+    </div>
+
+    <p class="section-intro">
+      Projetos autorais e demonstrações desenvolvidas durante minha jornada de aprendizado.
+    </p>
+  </div>
+
+  <div class="project-grid">
+
+    <article class="project-card project-featured">
+
+      <div class="project-preview cafe-preview">
+        <div class="preview-window">
+          <div class="preview-nav">
+            <b>poncho<span>.</span></b>
+            <small>INÍCIO &nbsp; CARDÁPIO &nbsp; CONTATO</small>
+          </div>
+
+          <div class="cafe-content">
+            <small>CAFÉ • PAUSA • CONEXÃO</small>
+            <strong>Seu momento<br>começa aqui.</strong>
+            <span>☕</span>
+          </div>
+        </div>
+
+        <span class="preview-label">PROJETO CONCEITUAL</span>
+      </div>
+
+      <div class="project-info">
+        <div>
+          <span class="project-type">SITE INSTITUCIONAL</span>
+          <h3>Poncho Café</h3>
+          <p>Site conceitual para uma cafeteria fictícia, com identidade visual acolhedora e apresentação de produtos.</p>
+        </div>
+        <span class="project-index">01</span>
+      </div>
+
+      <div class="project-tags">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+      </div>
+
+    </article>
+
+    <article class="project-card">
+
+      <div class="project-preview beauty-preview">
+        <div class="beauty-window">
+          <small>STUDIO BELLA</small>
+          <strong>Realce sua<br>beleza natural.</strong>
+          <span>BELEZA • CUIDADO • VOCÊ</span>
+        </div>
+
+        <span class="preview-label">PROJETO CONCEITUAL</span>
+      </div>
+
+      <div class="project-info">
+        <div>
+          <span class="project-type">LANDING PAGE</span>
+          <h3>Studio Bella</h3>
+          <p>Modelo de página para apresentação dos serviços de um estúdio de beleza.</p>
+        </div>
+        <span class="project-index">02</span>
+      </div>
+
+      <div class="project-tags">
+        <span>HTML</span><span>CSS</span><span>Responsivo</span>
+      </div>
+
+    </article>
+
+    <article class="project-card project-coming">
+
+      <div class="coming-art">
+        <span>+</span>
+        <small>SEU PRÓXIMO PROJETO</small>
+      </div>
+
+      <div class="project-info">
+        <div>
+          <span class="project-type">EM DESENVOLVIMENTO</span>
+          <h3>Novidades em breve</h3>
+          <p>Novas ideias e experiências digitais serão adicionadas ao portfólio.</p>
+        </div>
+        <span class="project-index">03</span>
+      </div>
+
+      <div class="project-tags">
+        <span>Novas ideias</span>
+      </div>
+
+    </article>
+
+  </div>
+
+  <p class="portfolio-note">
+    * Projetos conceituais são demonstrações de estudo, não trabalhos contratados.
+  </p>
+
+</section>
+
+
+<section class="contact-section" id="contato">
+
+  <div class="container contact-content">
+
+    <span class="section-kicker">VAMOS CONVERSAR?</span>
+
+    <h2>Tem uma ideia?<br>
+      <span>Vamos tirar do papel.</span>
+    </h2>
+
+    <p>
+      Me conte um pouco sobre o que você precisa.
+      Será um prazer conversar sobre seu projeto.
+    </p>
+
+    <a class="button button-primary contact-button"
+       href="https://wa.me/5522997822577"
+       target="_blank"
+       rel="noopener noreferrer">
+       Falar pelo WhatsApp ↗
+    </a>
+
+    <a class="button button-ghost"
+       href="mailto:Shayennealmeida@gmail.com">
+       Enviar e-mail ✉
+    </a>
+
+    <div class="contact-socials">
+      <a href="mailto:Shayennealmeida@gmail.com">
+        Shayennealmeida@gmail.com
+      </a>
+
+      <a href="https://github.com/shayhyun"
+         target="_blank"
+         rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+
+      <a href="https://www.linkedin.com/in/shayenne-almeida-b39425212/"
+         target="_blank"
+         rel="noopener noreferrer">
+        LinkedIn ↗
+      </a>
+    </div>
+
+  </div>
+
+  <div class="contact-decoration">S<span>.</span></div>
+
+</section>
+
+
+    <div class="contact-socials">
+      <a href="https://github.com/shayhyun" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/shayenne-almeida/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+
+  </div>
+
+  <div class="contact-decoration">S<span>.</span></div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+  <div class="container footer-inner">
+
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">S<span>.</span></span>
+      <span class="brand-name">SHAYENNE <b>DEV</b></span>
+    </a>
+
+    <p>© <span id="year"></span> Shayenne Almeida Dev. Feito com dedicação.</p>
+
+    <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
